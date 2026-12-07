@@ -4,28 +4,28 @@
 class SplitfireAgent < Formula
   desc 'Music assistant that speaks the Agent Client Protocol'
   homepage 'https://github.com/SplitFireAI/splitfire-agent'
-  version '1.4.0'
+  version '1.5.0'
   license 'Apache-2.0'
 
   on_macos do
     on_arm do
-      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.4.0/splitfire-agent-darwin-arm64.tar.gz'
-      sha256 '187f51e826bbb72b60db2d11fed7f642d21522420795cbded55cb794659672d6'
+      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.5.0/splitfire-agent-darwin-arm64.tar.gz'
+      sha256 '7767dd28385fb35e03faf7f0745804d18cf3237b2c895ba4988d02d770bcff2c'
     end
     on_intel do
-      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.4.0/splitfire-agent-darwin-x64.tar.gz'
-      sha256 '78022bbaae16eb5045ee4b5924906e3bb16c2b3101d8457171dfc5b35fcc8381'
+      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.5.0/splitfire-agent-darwin-x64.tar.gz'
+      sha256 '33cb3c41d7e98db63690be1c634c04b548b4c7aee7aed355b64345ef2b491ae4'
     end
   end
 
   on_linux do
     on_arm do
-      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.4.0/splitfire-agent-linux-arm64.tar.gz'
-      sha256 'bb8e8a4f35589bfb9b28f26b7c051bdf6e3d938043413b6ccf23585b6a91e58e'
+      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.5.0/splitfire-agent-linux-arm64.tar.gz'
+      sha256 '17db0e740e4052cb51e81a804cfc5de373648367493542cab8c4faedeea765bc'
     end
     on_intel do
-      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.4.0/splitfire-agent-linux-x64.tar.gz'
-      sha256 'dcc4d867a88fcf48e319fd99868ac3559a5d1331c7a29e990dfe94e83d2dc689'
+      url 'https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.5.0/splitfire-agent-linux-x64.tar.gz'
+      sha256 '1fd1c42ff38e8a6b09db6e18ab7918ef85c1b7e8d66356f25e86430bde060ac6'
     end
   end
 
